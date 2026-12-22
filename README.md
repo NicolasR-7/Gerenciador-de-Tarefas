@@ -60,6 +60,6 @@ Os dados são armazenados em memória utilizando `ArrayList`. Portanto, usuário
 
 ## Autor
 
-**Nyck Renato**
+**Nicolas Renato**
 
 Estudante de tecnologia com foco em desenvolvimento de software, Java e Backend.
